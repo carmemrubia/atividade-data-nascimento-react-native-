@@ -1,0 +1,86 @@
+import { StyleSheet } from 'react-native';
+
+const estilos = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#FFF0F5',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 24,
+  },
+  card: {
+    width: '100%',
+    maxWidth: 380,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 20,
+    padding: 28,
+    shadowColor: '#D6336C',
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.15,
+    shadowRadius: 16,
+    elevation: 5,
+  },
+  titulo: {
+    fontSize: 26,
+    fontWeight: '700',
+    color: '#D6336C',
+    marginBottom: 24,
+    textAlign: 'center',
+  },
+  input: {
+    borderWidth: 1.5,
+    borderColor: '#F3B6CE',
+    borderRadius: 12,
+    padding: 14,
+    width: '100%',
+    marginBottom: 18,
+    fontSize: 16,
+    color: '#4A3140',
+    backgroundColor: '#FFFAFC',
+  },
+  botao: {
+    backgroundColor: '#D6336C',
+    paddingVertical: 14,
+    borderRadius: 12,
+    width: '100%',
+    alignItems: 'center',
+    shadowColor: '#D6336C',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 3,
+  },
+  textoBotao: {
+    color: '#fff',
+    fontWeight: '700',
+    fontSize: 16,
+    letterSpacing: 0.5,
+  },
+  resultadoBox: {
+    marginTop: 22,
+    backgroundColor: '#FFE3EE',
+    borderRadius: 12,
+    padding: 18,
+    width: '100%',
+    alignItems: 'center',
+  },
+  resultadoIdade: {
+    fontSize: 24,
+    fontWeight: '800',
+    color: '#D6336C',
+    marginBottom: 6,
+  },
+  resultadoClassificacao: {
+    fontSize: 20,
+    fontWeight: '600',
+    color: '#D6336C',
+  },
+  erro: {
+    marginTop: 16,
+    fontSize: 14,
+    color: '#C0392B',
+    textAlign: 'center',
+  },
+});
+
+export default estilos;
